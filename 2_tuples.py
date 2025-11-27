@@ -11,4 +11,9 @@
 # Call the function with person.
 
 # Write your code here:
+
 person = ("Alice", 21)
+def print_person(info): 
+    (name, age) = info 
+    print(f"Alice is 21 years old.")
+print_person(person) 
