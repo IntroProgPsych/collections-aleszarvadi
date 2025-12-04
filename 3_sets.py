@@ -11,4 +11,11 @@
 # Call the function with "kiwi" and print the result.
 
 # Write your code here:
+
 fruits = {"apple", "banana", "orange"}
+def add_fruit(fruits, new_fruit):
+    fruits.add(new_fruit)
+    new_fruit = "kiwi" 
+    return (fruits)
+add_fruit(fruits, "kiwi") 
+print(fruits) 

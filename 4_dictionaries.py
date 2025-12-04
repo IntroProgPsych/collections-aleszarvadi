@@ -20,3 +20,11 @@ capitals = {
     "Germany": "Berlin",
     "Spain": "Madrid"
 }
+country = input("Country name: ")
+def get_capital(country, capitals_dict):
+    if country in capitals:
+        return capitals_dict[country]
+    else:
+        return "Unknown"
+print(get_capital(country, capitals)) 
+     
